@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Commerce Demo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>E-Commerce Core Services Platform</h1>
+    <div class="container">
+        <!--Product inventory-->
+        <div class="box">
+            <h2>Add Product</h2>
+            <input id="pid" placeholder="Product ID">
+            <input id="pname" placeholder="Name">
+            <input id="pcat" placeholder="Category">
+            <input id="pprice" type="number" placeholder="Price">
+            <input id="pstock" type="number" placeholder="Stock">
+            <button onclick="addProduct()">Add Product</button>
+        </div>
+        <!--cart-->
+        <div class="box">
+            <h2>Add to Cart</h2>
+            <input id="cname" placeholder="Name">
+            <input id="cprice" type="number" placeholder="Price">
+            <input id="cqty" type="number" placeholder="Quantity">
+            <button onclick="additem()">Add Item</button>
+
+            <h3>Cart Total:<span id="total">0</span></h3>
+            <button onclick="checkout()">Checkout</button>
+        </div>
+    </div>
+    <script src="shoppingCart.js"></script>
+    <script src="inventoryManager.js"></script>
+    <footer class="footer">
+        <div class="footer-section">
+            <h3>Shop Easy</h3>
+            <h3>Contact</h3>
+            <p>Email:support@shopeasy.com</p>
+        </div>
+        <div class="footer-bottom">
+            @2026 ShopEasy.All Rights Reserved.
+        </div>
+    </footer>
+</body>
+</html>
